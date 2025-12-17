@@ -1,0 +1,107 @@
+/* Simple reset */
+*,
+*::before,
+*::after {
+    box-sizing: border-box
+}
+
+html,
+body {
+    height: 100%
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial;
+    line-height: 1.4;
+    color: #111;
+    background: #f8fafc;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column
+}
+
+header,
+footer {
+    background: #0d6efd;
+    color: #fff;
+    padding: 0.75rem 1rem
+}
+
+.container {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0.75rem 1rem
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+
+header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header h1 {
+    font-size: 1rem;
+    margin: 0
+}
+
+nav a {
+    color: inherit;
+    text-decoration: none;
+    margin-left: 1rem;
+    font-weight: 600
+}
+
+main {
+    flex: 1;
+    display: flex;
+    gap: 1rem;
+    padding: 1.25rem 0
+}
+
+/* responsive column layout: content + sidebar */
+article {
+    flex: 2;
+    background: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04)
+}
+
+aside {
+    flex: 1;
+    min-width: 200px;
+    background: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04)
+}
+
+footer {
+    font-size: 0.9rem;
+    text-align: center
+}
+
+/* Mobile: stack */
+@media (max-width:720px) {
+    main {
+        flex-direction: column
+    }
+
+    nav a {
+        margin-left: 0.5rem;
+        font-size: 0.95rem
+    }
+
+    header h1 {
+        font-size: 0.95rem
+    }
+}

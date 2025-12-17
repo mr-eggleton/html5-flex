@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>HTML5 Flex Boilerplate</title>
+    <meta name="description" content="Starter HTML5 document with flexible layout" />
+    <meta name="theme-color" content="#0d6efd" />
+    <!--<link rel="icon" href="" />-->
+    <link rel="stylesheet" href="styles.grid.css" />
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>Site Title</h1>
+            <nav aria-label="Main navigation">
+                <a href="#">Home</a>
+                <a href="#">Docs</a>
+                <a href="#">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" role="main">
+        <article>
+            <h2>Welcome</h2>
+            <p>This is a minimal HTML5 boilerplate with a responsive flexbox layout. Replace this content with your
+                project.</p>
+        </article>
+
+        <aside aria-label="Sidebar">
+            <h3>Sidebar</h3>
+            <p>Useful links or secondary content.</p>
+        </aside>
+
+         <article>
+            <h2>Welcome 2</h2>
+            <p>This is a minimal HTML5 boilerplate with a responsive flexbox layout. Replace this content with your
+                project.</p>
+        </article>
+        <article>
+            <h2>Welcome 3</h2>
+            <p>This is a minimal HTML5 boilerplate with a responsive flexbox layout. Replace this content with your
+                project.</p>
+        </article>
+    </main>
+
+    <footer>
+        <div class="container">
+            &copy; <span id="year"></span> — Built with HTML5 & Flexbox
+        </div>
+    </footer>
+
+
+    <script>
+        // Small scripts: set current year and enable basic progressive enhancement
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
